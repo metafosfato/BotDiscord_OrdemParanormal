@@ -1,5 +1,7 @@
 # Bot Discord — IA e busca vetorial
 
+[![Testes Python](https://github.com/metafosfato/BotDiscord_OrdemParanormal/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/metafosfato/BotDiscord_OrdemParanormal/actions/workflows/tests.yml)
+
 Projeto pessoal de um assistente de sessões de RPG no Discord, com regras de domínio implementadas em Python e recuperação de contexto por busca vetorial. O projeto é independente e utiliza serviços externos configurados pelo usuário.
 
 ## Funcionalidades
