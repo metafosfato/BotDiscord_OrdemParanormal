@@ -1,4 +1,5 @@
-import pytest
+from unittest.mock import patch
+import httpx
 from src.adapters.cris.cris_fetcher import CRISFetcherAdapter
 
 def test_parsear_dict_cris():
@@ -42,7 +43,8 @@ def test_importar_ficha_fallback_url_invalida():
     adapter = CRISFetcherAdapter()
     
     # URL fictícia para testar a resiliência do fallback
-    personagem = adapter.importar_ficha_por_url("https://crisordemparanormal.com/ficha/invalid_test_url")
+    with patch("src.adapters.cris.cris_fetcher.httpx.get", side_effect=httpx.ConnectError("offline")):
+        personagem = adapter.importar_ficha_por_url("https://crisordemparanormal.com/ficha/invalid_test_url")
 
     assert personagem is not None
     assert "Agente" in personagem.nome

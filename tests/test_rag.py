@@ -1,8 +1,10 @@
 import pytest
 from src.adapters.rag.supabase_rag_adapter import SupabaseRAGAdapter
 
-def test_rag_adapter_fallback_local():
+def test_rag_adapter_fallback_local(monkeypatch):
     # Testa se o adaptador RAG retorna respostas úteis de regras mesmo sem Supabase configurado
+    for chave in ("SUPABASE_URL", "SUPABASE_KEY", "GEMINI_API_KEY"):
+        monkeypatch.delenv(chave, raising=False)
     adapter = SupabaseRAGAdapter(supabase_client=None, api_key=None)
 
     # Consulta sobre sanidade
