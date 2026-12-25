@@ -1,7 +1,5 @@
 import os
 import sys
-import argparse
-from typing import List, Dict, Any
 from dotenv import load_dotenv
 
 # Adiciona a raiz do projeto ao path do python

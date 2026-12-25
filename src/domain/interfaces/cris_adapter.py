@@ -1,5 +1,5 @@
 from abc import ABC, abstractmethod
-from src.domain.entities.personaje import Personagem
+from src.domain.entities.personagem import Personagem
 
 class ICRISAdapter(ABC):
     """

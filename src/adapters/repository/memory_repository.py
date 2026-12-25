@@ -1,6 +1,6 @@
 from typing import Dict, List, Optional
-from src.domain.entities.personaje import Personagem
-from src.domain.interfaces.personaje_repository import IPersonagemRepository
+from src.domain.entities.personagem import Personagem
+from src.domain.interfaces.personagem_repository import IPersonagemRepository
 
 class MemoriaPersonagemRepository(IPersonagemRepository):
     """

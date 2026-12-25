@@ -1,6 +1,6 @@
-from src.domain.entities.personaje import Personagem
+from src.domain.entities.personagem import Personagem
 from src.domain.interfaces.cris_adapter import ICRISAdapter
-from src.domain.interfaces.personaje_repository import IPersonagemRepository
+from src.domain.interfaces.personagem_repository import IPersonagemRepository
 
 class ImportarPersonagemCRISUseCase:
     """

@@ -1,7 +1,6 @@
 import os
 import sys
 import io
-import asyncio
 from dotenv import load_dotenv
 from src.infrastructure.discord.bot_client import OrdemBotClient
 

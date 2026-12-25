@@ -1,12 +1,15 @@
 # Environment variables & secrets
 .env
-Chaves_discord.txt
+.env.*
+!.env.example
 
 # Python bytecode / cache
 __pycache__/
 *.py[cod]
 *$py.class
 .pytest_cache/
+.coverage
+htmlcov/
 
 # Virtual Environments
 venv/

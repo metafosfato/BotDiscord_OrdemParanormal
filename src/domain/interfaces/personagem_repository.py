@@ -1,6 +1,6 @@
 from abc import ABC, abstractmethod
 from typing import List, Optional
-from src.domain.entities.personaje import Personagem
+from src.domain.entities.personagem import Personagem
 
 class IPersonagemRepository(ABC):
     """

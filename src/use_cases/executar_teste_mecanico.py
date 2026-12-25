@@ -1,6 +1,6 @@
 from typing import Optional
 from src.domain.entities.resultado_dado import ResultadoDado
-from src.domain.interfaces.personaje_repository import IPersonagemRepository
+from src.domain.interfaces.personagem_repository import IPersonagemRepository
 
 class ExecutarTesteMecanicoUseCase:
     """

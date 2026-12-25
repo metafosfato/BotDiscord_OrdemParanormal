@@ -1,5 +1,5 @@
 import pytest
-from src.domain.entities.personaje import Personagem
+from src.domain.entities.personagem import Personagem
 from src.domain.entities.memoria_sessao import MemoriaSessao
 
 def test_rolagem_teste_pericia_atributo_positivo():
